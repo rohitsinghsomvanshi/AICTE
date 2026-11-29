@@ -10,6 +10,18 @@ The work uses a sales dataset to turn raw information into structured analysis a
 
 I am an MCA final-year student interested in Data Analytics, Business Intelligence, and Data Science. I enjoy working with data, identifying patterns, building dashboards, and communicating findings clearly.
 
+## 🎉 Excited to Share My Internship Completion!
+
+I am happy to announce that I have successfully completed my Data Analytics Internship at ApexPlanet Software Pvt. Ltd.
+
+📅 Duration: 01 October 2026 – 29 November 2026
+⏳ Internship Duration: 8 Weeks & 3 Days
+💻 Mode: Virtual / Online
+
+During this internship, I gained practical exposure to data analytics, participated in assigned tasks, project development activities, and practical learning exercises.
+
+
+
 ## Technical Skills & Tools
 
 - **Programming & Analysis:** Python, Pandas, NumPy
