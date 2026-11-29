@@ -1,4 +1,4 @@
-# Data Analytics Internship Portfolio
+# Data Analytics Internship 
 
 **Rohit Singh | MCA Final-Year Student | Aspiring Data Analyst**
 
