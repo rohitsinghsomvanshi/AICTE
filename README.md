@@ -10,7 +10,7 @@ The work uses a sales dataset to turn raw information into structured analysis a
 
 I am an MCA final-year student interested in Data Analytics, Business Intelligence, and Data Science. I enjoy working with data, identifying patterns, building dashboards, and communicating findings clearly.
 
-## 🎉 Excited to Share My Internship Completion!
+## 🎉 Excited to Share My Internship Completion!!
 
 I am happy to announce that I have successfully completed my Data Analytics Internship at ApexPlanet Software Pvt. Ltd.
 
