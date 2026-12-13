@@ -5,7 +5,9 @@
 Welcome to my Data Analytics internship portfolio. This repository brings together the work completed across four project stages, from understanding and preparing raw data to exploratory analysis, dashboard development, customer segmentation, and statistical storytelling.
 
 The work uses a sales dataset to turn raw information into structured analysis and business-oriented insights.
-
+<p align ="center">
+<img src="" alt="CodSoft Data Science Internship Certificate" >
+  </p>
 ## About Me
 
 I am an MCA final-year student interested in Data Analytics, Business Intelligence, and Data Science. I enjoy working with data, identifying patterns, building dashboards, and communicating findings clearly.
