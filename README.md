@@ -6,7 +6,7 @@ Welcome to my Data Analytics internship portfolio. This repository brings togeth
 
 The work uses a sales dataset to turn raw information into structured analysis and business-oriented insights.
 <p align ="center">
-<img src="" alt="CodSoft Data Science Internship Certificate" >
+<img src="https://github.com/rohitsinghsomvanshi/AICTE/blob/main/Apex/Certificate.png?raw=true" alt="AICTE Internship Certificate" >
   </p>
 ## About Me
 
