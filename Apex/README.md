@@ -42,7 +42,7 @@ Deliverables: Updated datasets, EDA scripts/notebooks, and visual insights.
 
 ###  1. Sales Analysis Dashboard
 
-![Sales Analysis Dashboard](Sales_Analysisi_Dashboard.jpg)
+![Sales Analysis Dashboard](https://github.com/rohitsinghsomvanshi/AICTE/blob/main/Apex/3.Analysis%20&%20Dashboard/Sales_Analysisi_Dashboard.jpg?raw=true)
 
 The dashboard presents sales KPIs and breakdowns such as monthly sales trends, category-wise sales, city-wise sales, gender contribution, and quantity versus sales.
 
