@@ -75,7 +75,7 @@ The project groups customers into five segments: High Value Recent, At Risk High
 
 ## Repository Structure
 
-```text
+```text 
 AICTE/
 ├── README.md
 └── Apex/
