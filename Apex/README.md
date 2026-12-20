@@ -54,7 +54,7 @@ The dashboard presents sales KPIs and breakdowns such as monthly sales trends, c
 
 ## 2. Customer Segmentation Dashboard
 
-![Customer Segmentation Dashboard](CUSTOMER%20SEGMENTATION%20ANALYSIS%20-%20DASHBOARD.jpg)
+![Customer Segmentation Dashboard](https://github.com/rohitsinghsomvanshi/AICTE/blob/main/Apex/3.Analysis%20&%20Dashboard/CUSTOMER%20SEGMENTATION%20ANALYSIS%20-%20DASHBOARD.jpg?raw=true)
 
 The customer segmentation work uses the RFM model:
 
