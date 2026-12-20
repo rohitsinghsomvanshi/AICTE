@@ -8,6 +8,7 @@ The work uses a sales dataset to turn raw information into structured analysis a
 <p align ="center">
 <img src="https://github.com/rohitsinghsomvanshi/AICTE/blob/main/Apex/Certificate.png?raw=true" alt="AICTE Internship Certificate" >
   </p>
+  
 ## About Me
 
 I am an MCA final-year student interested in Data Analytics, Business Intelligence, and Data Science. I enjoy working with data, identifying patterns, building dashboards, and communicating findings clearly.
