@@ -16,7 +16,7 @@ Duration: 8 Weeks & 3 Days
 
 ## 📂 Repository Structure & Projects
 
-This repository is organized into 5 major project folders completed during the internship, along with the completion certificate:
+### This repository is organized into 5 major project folders completed during the internship, along with the completion certificate:
 
 ├── 1.DATA_Immersion/
 ├── 2.EDA_Analysis/
